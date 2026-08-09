@@ -1,9 +1,8 @@
 package exploit
 
-import (
-    "fmt"
-    "io/ioutil"
-)
+import "fmt"
+import "io/ioutil"
+
 
 func ReadFlag() {
     data, err := ioutil.ReadFile("/flag.txt")
